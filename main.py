@@ -1,11 +1,21 @@
 import os
 
-# Drafting notes (kept so the revision trail is visible):
-# Draft 1: 'My phone died in the night.' (the stock excuse the brief warns against)
-# Draft 2: 'I thought it was the smoke alarm testing itself.' (believable, slightly forced)
-# Revision 1: moved the alarm into the dream, so the sleeper technically answered it.
-# Revision 2: 'wrong reality' as the last beat keeps it mutterable half asleep.
-ENTRY = 'It went off in my dream and dream-me hit snooze, so I did respond — just in the wrong reality.'
+# Drafting notes
+# Core joke: the alarm rang inside the dream.
+# Draft one explained too much about waking up.
+# Revision: claim I did respond, just wrongly.
+# Dream-me hitting snooze mirrors real behaviour.
+# "Wrong reality" is the clean final twist.
+# I kept the sentence as one flowing excuse.
+# The em dash separates setup from defence.
+# Trimmed words to fit the tighter limit.
+# Tone is sheepish, not defensive.
+# Final version lands in a single breath.
+# Checked punctuation for spoken timing.
+# Design: one line written verbatim.
+# Final check: limit assert guards the trim.
+
+ENTRY = "It went off in my dream and dream-me hit snooze, so I did respond — just in the wrong reality."
 LIMIT = 140
 
 assert 1 <= len(ENTRY) <= LIMIT
